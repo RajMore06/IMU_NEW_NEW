@@ -1,0 +1,14 @@
+../Core/Src/main.c:124:5:main	36
+../Core/Src/main.c:441:6:SystemClock_Config	4
+../Core/Src/main.c:487:13:MX_CAN_Init	2
+../Core/Src/main.c:524:13:MX_I2C1_Init	4
+../Core/Src/main.c:572:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:607:13:MX_GPIO_Init	1
+../Core/Src/main.c:633:6:canTransmit	3
+../Core/Src/main.c:646:6:canInit_recieveMultiID	3
+../Core/Src/main.c:673:13:BNO055_StartFastReset	2
+../Core/Src/main.c:728:14:HeadingAbsoluteDifference	3
+../Core/Src/main.c:742:13:BNO055_WaitForStableStartupHeading	7
+../Core/Src/main.c:817:14:HeadingSignedDifference	3
+../Core/Src/main.c:834:14:CircularHeadingMean	2
+../Core/Src/main.c:850:6:Error_Handler	1
